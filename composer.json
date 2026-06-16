@@ -1,0 +1,20 @@
+{
+  "name": "toweringmedia/module-seo-images-webp",
+  "description": "Convert all your Magento product and content images to WebP format in bulk from admin. SEO WebP Optimizer reduces image file sizes by up to 80% versus JPEG and PNG, improving Core Web Vitals scores, page speed, and search rankings \u2014 with dry-run preview and archive-before-delete safety built in.",
+  "type": "magento2-module",
+  "homepage": "https://toweringmedia.com/seo-webp-image-optimizer-for-magento-2",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.1",
+    "magento/framework": ">=103.0"
+  },
+  "support": {
+    "docs": "https://toweringmedia.com/seo-webp-image-optimizer-for-magento-2",
+    "source": "https://github.com/Toweringmedia-extensions/module-seo-images-webp"
+  },
+  "autoload": {
+    "files": [
+      "registration.php"
+    ]
+  }
+}
